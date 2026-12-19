@@ -1,7 +1,11 @@
+
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  server: { host: true },
+  base: '/3D-Portfolio-Generator-An-Interactive-Portfolio-Website-Builder/',
+  server: {
+    host: true
+  }
 });
